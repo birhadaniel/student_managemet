@@ -1,0 +1,261 @@
+/* General styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9f9f9;
+    color: #333;
+}
+
+.container {
+    /* text-align: center; */
+    margin-top: 30px;
+}
+
+h1 {
+    font-size: 2.5em;
+    color: #444;
+}
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #3498db;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+.stats {
+    margin: 20px auto;
+    font-size: 1.5em;
+    color: #555;
+    text-align: center;
+}
+
+.links {
+    margin-top: 30px;
+}
+
+/* Form styles */
+.form {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 15%;
+  }
+.student_form {
+    background-color: #19305c;
+    padding:20px;
+    max-width: 400px;
+    margin: 20px auto;
+    border-radius: 15px;
+}
+.student_form h1{
+    text-align: center;
+    margin: 10px 0;
+    text-transform: uppercase;
+    color: white;
+    font-size: 28px;
+}
+.input_row input {
+    width: 370px;
+    padding: 8px 10px;
+    margin: 5px 0 15px 0;
+    border: none;
+    background: #f3dadf;
+    outline: none;
+    color: black;
+    border-radius: 15px;
+  }
+  .input_row select {
+    width: 370px;
+    padding: 7px 20px;
+    margin: 5px 0 15px 0;
+    border: none;
+    background: #f3dadf;
+    color: black;
+    outline: none;
+    border-radius: 15px;
+  }
+  .input_row label {
+    color: #fff;
+  }
+.student_form .btn {
+    width: 370px;
+    padding: 10px;
+    border: none;
+    border-radius: 20px;
+    background-color: #7003c9;
+    color: #fff;
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-top: 25px;
+    cursor: pointer;
+}
+.student_form .btn:hover {
+    color: #7003c9;
+    background-color: #f3dadf;
+
+}
+
+.success {
+    color: green;
+    font-weight: bold;
+    text-align: center;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+    text-align: center;
+}
+/* Table styles */
+.students-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 30px;
+    border: 3px solid #f2d8a7;
+}
+
+.students-table th, .students-table td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: left;
+}
+
+.students-table th {
+    background-color: #8a1584;
+    font-weight: bold;
+    color: #fff;
+}
+
+.students-table tr:nth-child(even) {
+    background-color: #9ea09d;
+}
+.students-table tr:nth-child(odd) {
+    background-color: #729bb3;
+}
+td button {
+    padding: 4px 7px;
+    border-radius: 20px;
+    color: black;
+    cursor: pointer;
+    font-weight: bold;
+    border: none;
+  }
+  td .btn2 {
+    background-color: #e23f0d;
+  }
+td .btn1{
+    background-color: #007bff;
+}
+
+/* Pagination styles */
+.pagination {
+    margin: 20px 0;
+    text-align: center;
+}
+
+.pagination .btn {
+    display: inline-block;
+    margin: 5px;
+    padding: 8px 12px;
+    text-decoration: none;
+    background-color: #007bff;
+    color: white;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.pagination .btn:hover {
+    background-color: #0056b3;
+}
+
+.pagination .btn.active {
+    background-color: #0056b3;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #f4f4f4;
+    border-top: 1px solid #ddd;
+    color: #555;
+}
+
+/* header navigation */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.side_body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+img{
+    width: 70px;
+}
+.content h2{
+    text-align: center;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+.content {
+    padding: 20px;
+    width: 100%;
+}
+.navitems .links .active{
+    background-color: #7003c9;
+}
+.navitems{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: black;
+    padding-right: 30px;
+}
+.navitems span{
+    display: flex;
+    align-items: center;
+    color: White;
+    padding: 9px;
+}
+.navitems .links{
+    display: flex;
+}
+.navitems .links a{
+    text-decoration: none;
+    color: white;
+    margin-left: 15px;
+    font-weight: 600;
+    border-radius: 5px;
+    padding: 10px;
+}
+.navitems .links a:hover{
+    background-color: #7003c9;
+}
+@media (max-width: 900px) {
+.content {
+    margin-left: 0;
+}
+.content h2{
+    font-size: 25px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+}
+}
+@media (max-width: 600px) {
+.navitems .links {
+    display: none;
+}
+.content h2{
+    font-size: 18px;
+}
+}
+
+
+
+
